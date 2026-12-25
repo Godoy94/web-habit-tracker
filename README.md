@@ -1,8 +1,10 @@
 # Meus Hábitos ✅
 
-[![CI](https://github.com/Godoy94/habit-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/Godoy94/habit-tracker/actions/workflows/ci.yml)
+[![CI](https://github.com/Godoy94/web-habit-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/Godoy94/web-habit-tracker/actions/workflows/ci.yml)
 
 Um app para acompanhar hábitos do dia a dia: você marca o que fez, vê a sequência de dias seguidos e o histórico da semana ou do mês. Fiz o mesmo app **duas vezes**, uma em **Angular** e outra em **React**, com as mesmas funcionalidades e o mesmo visual.
+
+![Meus Hábitos mostrando a lista de hábitos do dia, sequências e progresso](docs/screenshot.png)
 
 ## O que dá para fazer
 
@@ -33,12 +35,12 @@ Um app para acompanhar hábitos do dia a dia: você marca o que fez, vê a sequ�
 
 | Pasta | Stack |
 | --- | --- |
-| [`angular/`](angular) | Angular 22 (standalone components, signals, `linkedSignal`, `@let`, zoneless), Tailwind CSS 4, testes com Vitest |
+| [`angular/`](angular) | Angular 22 (standalone components, signals, `linkedSignal`, `@let`, zoneless), Tailwind CSS 4, testes com Vitest, lint com oxlint |
 | [`react/`](react) | React 19, Vite, TypeScript, Tailwind CSS 4, testes com Vitest e React Testing Library, lint com oxlint |
 
 ## Como rodar
 
-Pré-requisito: [Node.js](https://nodejs.org/) 22.22+ ou 24 (o CI usa a versão 24).
+Pré-requisito: [Node.js](https://nodejs.org/) 22.22+ (o CI roda no Node 22).
 
 ### Angular
 
@@ -46,6 +48,7 @@ Pré-requisito: [Node.js](https://nodejs.org/) 22.22+ ou 24 (o CI usa a versão 
 cd angular
 npm install
 npm start          # abre em http://localhost:4200
+npm run lint       # roda o lint com oxlint
 npm test           # roda os testes uma vez
 npm run build      # gera a versão de produção em dist/angular/browser
 ```
@@ -64,7 +67,7 @@ npm run build      # gera a versão de produção em dist
 ## Estrutura
 
 ```
-habit-tracker/
+web-habit-tracker/
 ├── angular/src/app/
 │   ├── core/            # dates.ts, habits.ts (sequências, percentual, validação), storage.ts
 │   ├── habit-store.ts   # estado com signals + localStorage
